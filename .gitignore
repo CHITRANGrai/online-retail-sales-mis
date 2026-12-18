@@ -1,0 +1,4 @@
+node_modules
+dist
+.vercel
+data/sales_lines.csv
