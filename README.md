@@ -22,4 +22,4 @@ December 2011 stops on 9 December, so that month is not a full month.
 - **MonthCard** is read with HLOOKUP.
 - **Dashboard** uses SUMIFS for the country totals.
 
-`sql/sales.sql` is the same cut. The live page reads `public/mis.json`.
+`sql/sales.sql` is the same cut. The live page reads `public/mis.json` and `public/detail.json`. Product, weekday, and country-month figures are summed from `data/sales_lines.csv`.
